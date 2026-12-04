@@ -105,6 +105,7 @@ Here are some ideas to get you started:
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Surge](https://img.shields.io/badge/Surge-Hosting-8B5CF6?style=for-the-badge&logo=surge&logoColor=white)
+![Surge](https://img.shields.io/badge/Surge-Hosting-000000?style=for-the-badge)
 
 
 ### ⚡ Automation
