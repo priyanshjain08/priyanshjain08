@@ -47,6 +47,12 @@ Here are some ideas to get you started:
 
 <br>
 
+## 🛠️ Services
+![Website Development](https://img.shields.io/badge/Website_Development-0078D7?style=for-the-badge&logo=googlechrome&logoColor=white)
+![Graphic Design](https://img.shields.io/badge/Graphic_Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+<br>
+
 
 ## 💻 Tech Stack
 
