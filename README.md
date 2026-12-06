@@ -106,8 +106,8 @@ Here are some ideas to get you started:
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![GoDaddy](https://img.shields.io/badge/GoDaddy-1BDBDB?style=for-the-badge&logo=godaddy&logoColor=black)
 ![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=for-the-badge&logo=hostinger&logoColor=white)
-![Bluehost](https://img.shields.io/badge/Bluehost-0060A9?style=for-the-badge&logo=bluehost&logoColor=white)
 ![Koyeb](https://img.shields.io/badge/Koyeb-121212?style=for-the-badge&logo=koyeb&logoColor=white)
+![Squarespace](https://img.shields.io/badge/Squarespace-000000?style=for-the-badge&logo=squarespace&logoColor=white)
 
 <!--![Surge](https://img.shields.io/badge/Surge-000000?style=for-the-badge&logo=YOUR_BASE64_SVG)-->
 
