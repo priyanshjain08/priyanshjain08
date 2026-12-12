@@ -183,7 +183,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+![Profile Views](https://komarev.com/ghpvc/?username=priyanshjain080&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
 
 </div>
 
