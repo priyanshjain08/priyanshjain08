@@ -9,8 +9,7 @@
 
 <br>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=Web+Developer+from+Ajmer;Building+Modern+Web+Experiences;Frontend+%26+UI+Enthusiast;Turning+Ideas+into+Reality"
-  />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Building+Modern+Web+Experiences;Turning+Ideas+into+Reality;Crafting+Clean+%26+Responsive+Interfaces;Driven+by+Curiosity%2C+Powered+by+Code;Always+Learning%2C+Always+Building" />
 </p>
 
 
