@@ -1,6 +1,9 @@
 <h1 align = "center">Hi, I'm Priyansh👋🏻</h1><p align="center"> 
 
-<p align = "center"> Student • Web Designer • Tech Enthusiast</p>
+<h3 align="center">
+  <b>Student • Web Designer • Tech Enthusiast</b>
+</h3>
+<!-- <p align = "center"> Student • Web Designer • Tech Enthusiast</p> -->
 <!-- <p align="center">
   <img src="./assets/coffee-code-deploy.gif" width="700">
 </p> -->
