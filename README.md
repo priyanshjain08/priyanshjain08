@@ -209,10 +209,12 @@ Here are some ideas to get you started:
 ### Personal Portfolio
 
 Exploring, building, and learning through code. A portfolio of my technical skills, projects, and development journey.
+https://pj-portfolio-08.web.app/
 
 ### C Programming Universe
 
 An interactive, space-themed C Programming collection featuring **20 practical programs** covering arrays, loops, matrices, searching, sorting, number operations, and strings. Explore programs through an animated solar system interface with individual code and output viewers.
+https://c-programming-projects.web.app/
 
 <!--### Personal Portfolio
 
