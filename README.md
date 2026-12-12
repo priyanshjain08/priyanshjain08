@@ -197,13 +197,7 @@ Here are some ideas to get you started:
   <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare,wordpress&theme=dark" />
 </p>
 
-### ⚡ Automation
-
-<p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-</p>
--->
-
+<br>
 
 ## 📂 Featured Projects
 
