@@ -180,8 +180,19 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 </p>
 
 <br>
+<br>
 
 ## 📈 Profile Views
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=priyanshjain08&label=PROFILE%20VIEWS&color=0e75b6&style=flat"
+    alt="Profile Views"
+  />
+</p>
+
+<br>
+<!--## 📈 Profile Views
 
 <div align="center">
 
