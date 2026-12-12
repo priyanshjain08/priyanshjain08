@@ -157,7 +157,8 @@ Here are some ideas to get you started:
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
 
 <br>
-## 💻 Tech Stack
+
+<!--## 💻 Tech Stack
 
 ### 🎨 Frontend
 
@@ -200,6 +201,7 @@ Here are some ideas to get you started:
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
 </p>
+-->
 
 
 ## 📂 Featured Projects
