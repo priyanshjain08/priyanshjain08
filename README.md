@@ -189,7 +189,9 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 </div>
 
-![Animated Wave](https://waveify.onrender.com/api/wave?color=%23007CF0&height=100&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="Footer" />
+
+<!--![Animated Wave](https://waveify.onrender.com/api/wave?color=%23007CF0&height=100&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
 
 <!-- <p align="center">
   <img src="https://waveify.up.railway.app/api/wave/gradient?color=%230e75b6&height=100&width=1200" width="100%">
