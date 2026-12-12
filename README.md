@@ -197,7 +197,6 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 </p>
 
 <br>
-<!--## 📈 Profile Views
 
 <div align="center">
 
