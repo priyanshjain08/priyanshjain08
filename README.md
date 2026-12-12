@@ -169,7 +169,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 <br>
 
-## 📈 Contribution Activity
+## 📈 Github Activity
 
 
 <p align="center">
@@ -180,9 +180,6 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 </p>
 
 <br>
-<br>
-
-## 📈 Profile Views
 
 <p align="center">
   <img
