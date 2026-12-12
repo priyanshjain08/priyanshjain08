@@ -189,6 +189,10 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 </div>
 
+<p align="center">
+  <img src="https://waveify.up.railway.app/api/wave/gradient?color=%230e75b6&height=100&width=1200" width="100%">
+</p>
+
 <!--<p align="center">
   <a href="https://priyanshjain08.github.io/priyanshjain08/">
     <img src="YOUR-STATIC-CHART-PREVIEW.png"
