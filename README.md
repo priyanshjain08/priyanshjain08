@@ -206,6 +206,10 @@ Here are some ideas to get you started:
 
 ## 📂 Featured Projects
 
+### Personal Portfolio
+
+Exploring, building, and learning through code. A portfolio of my technical skills, projects, and development journey.
+
 ### C Programming Universe
 
 An interactive, space-themed C Programming collection featuring **20 practical programs** covering arrays, loops, matrices, searching, sorting, number operations, and strings. Explore programs through an animated solar system interface with individual code and output viewers.
