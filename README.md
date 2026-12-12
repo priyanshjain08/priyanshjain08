@@ -206,11 +206,15 @@ Here are some ideas to get you started:
 
 ## 📂 Featured Projects
 
+### C Programming Universe
+
+An interactive, space-themed C Programming collection featuring **20 practical programs** covering arrays, loops, matrices, searching, sorting, number operations, and strings. Explore programs through an animated solar system interface with individual code and output viewers.
+
 <!--### Personal Portfolio
 
 A responsive personal portfolio website of **Priyansh Jain**, presented as a web designer and digital creative. The site highlights an introduction, design and development skills, selected frontend projects, and contact option.-->
 
-### Stocksense
+<!--### Stocksense
 
 Multi-tenant inventory intelligence platform for retail, with demand forecasting, explainable replenishment, and an immutable stock ledger (FastAPI + React).
 
@@ -218,7 +222,7 @@ Multi-tenant inventory intelligence platform for retail, with demand forecasting
 
 A self-healing platform that detects service failures, diagnoses the cause, applies approved fixes automatically, and verifies the recovery.
 
-
+-->
 <b> More projects coming soon... </b>
 
 <br>
