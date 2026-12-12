@@ -157,6 +157,49 @@ Here are some ideas to get you started:
 ![Microsoft Word](https://img.shields.io/badge/Microsoft_Word-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white)
 
 <br>
+## 💻 Tech Stack
+
+### 🎨 Frontend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs&theme=dark" />
+</p>
+
+### ⚙️ Backend, Database & Cloud
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgres,mongodb,firebase,supabase,docker&theme=dark" />
+</p>
+
+### 💻 Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,java,kotlin,go&theme=dark" />
+</p>
+
+### 🛠️ Editor & Design
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,figma&theme=dark" />
+</p>
+
+### 🧰 Tools & Version Control
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab&theme=dark" />
+</p>
+
+### ☁️ Hosting, Cloud & Deployment
+
+<p>
+  <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare,wordpress&theme=dark" />
+</p>
+
+### ⚡ Automation
+
+<p>
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+</p>
 
 
 ## 📂 Featured Projects
