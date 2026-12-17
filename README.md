@@ -208,6 +208,10 @@ https://pj-portfolio-08.web.app/
 An interactive, space-themed C Programming collection featuring **20 practical programs** covering arrays, loops, matrices, searching, sorting, number operations, and strings. Explore programs through an animated solar system interface with individual code and output viewers.
 https://c-programming-projects.web.app/
 
+### StockVault
+A menu-driven Warehouse and Inventory Management System built using C programming and file handling. Features product management, supplier management, stock tracking, transaction history, and automated reports.
+https://stockvault-08.web.app
+
 <!--### Personal Portfolio
 
 A responsive personal portfolio website of **Priyansh Jain**, presented as a web designer and digital creative. The site highlights an introduction, design and development skills, selected frontend projects, and contact option.-->
