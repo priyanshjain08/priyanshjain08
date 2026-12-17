@@ -1,4 +1,4 @@
-<h1 align = "center">Hi, I'm Priyansh👋🏻</h1><p align="center"> 
+<h1 align = "center">Hi, I'm Priyansh👋🏻</h1><p align="center">
 
 <!--<h3 align="center">
   <b>Student • Web Designer • Tech Enthusiast</b>
