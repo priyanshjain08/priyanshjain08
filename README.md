@@ -227,17 +227,37 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 <br>
 
-## 📈 Github Activity
+
+## 📈 GitHub Activity
+
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshjain08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshjain08&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="65%" />
 </p>
 
 ## 💻 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshjain08&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshjain08&layout=compact&theme=tokyonight&hide_border=true" width="65%" />
+</p>
+
+## 🔥 Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=priyanshjain08&theme=tokyonight&hide_border=true" width="65%" />
+</p>
+
+## 📅 Contribution Overview
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshjain08&theme=tokyonight" width="95%" />
+</p>
+
+## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=priyanshjain08&label=PROFILE+VIEWS&color=blue&style=for-the-badge" />
 </p>
 
 
