@@ -254,6 +254,17 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 </div>
 
+
+<br>
+
+---
+
+<p align="center">
+  <b>✨ "Code is my language. Creativity is my framework."</b>
+</p>
+
+---
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="Footer" />
 
 <!--![Animated Wave](https://waveify.onrender.com/api/wave?color=%23007CF0&height=100&speed=4&width=1200&amplitude=20&frequency=2&waveType=default)
