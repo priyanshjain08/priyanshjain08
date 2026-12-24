@@ -1,40 +1,60 @@
 
-<svg width="1100" height="330" viewBox="0 0 1100 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="1100" height="330"
+     viewBox="0 0 1100 330"
+     fill="none"
+     xmlns="http://www.w3.org/2000/svg">
 
   <defs>
-    <!-- Main dark navy background -->
-    <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="330" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0D1117"/>
-      <stop offset="55%" stop-color="#0C1118"/>
-      <stop offset="100%" stop-color="#0A121A"/>
+
+    <!-- Deep blackish-blue background -->
+    <linearGradient id="bg"
+      x1="0" y1="0" x2="1100" y2="330"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="#090E15"/>
+      <stop offset="50%" stop-color="#080D13"/>
+      <stop offset="100%" stop-color="#090E15"/>
+
     </linearGradient>
 
-    <!-- Soft cyan glow on the right -->
-    <radialGradient id="glow">
-      <stop offset="0%" stop-color="#267B9E" stop-opacity="0.38"/>
-      <stop offset="55%" stop-color="#126080" stop-opacity="0.20"/>
-      <stop offset="100%" stop-color="#087FA5" stop-opacity="0"/>
+    <!-- Top-right blue glow -->
+    <radialGradient id="rightGlow"
+      cx="950" cy="65" r="430"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="#075477" stop-opacity="0.65"/>
+      <stop offset="35%" stop-color="#073B56" stop-opacity="0.42"/>
+      <stop offset="70%" stop-color="#102A3B" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#0A1119" stop-opacity="0"/>
+
     </radialGradient>
 
-    <!-- Subtle glow on the left -->
-    <radialGradient id="leftGlow">
-      <stop offset="0%" stop-color="#123D59" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#123D59" stop-opacity="0"/>
+    <!-- Bottom-left teal glow -->
+    <radialGradient id="leftGlow"
+      cx="70" cy="340" r="350"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="#123C50" stop-opacity="0.48"/>
+      <stop offset="40%" stop-color="#102C3D" stop-opacity="0.30"/>
+      <stop offset="75%" stop-color="#0D1B29" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#090E15" stop-opacity="0"/>
+
     </radialGradient>
 
-    <!-- Accent gradient -->
+    <!-- Cyan accent -->
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
       <stop stop-color="#42D9FF"/>
       <stop offset="1" stop-color="#3984FF"/>
     </linearGradient>
+
   </defs>
 
   <!-- Background -->
   <rect width="1100" height="330" rx="8" fill="url(#bg)"/>
 
-  <!-- Background lighting -->
-  <circle cx="970" cy="90" r="340" fill="url(#glow)"/>
-  <circle cx="80" cy="330" r="230" fill="url(#leftGlow)"/>
+  <!-- Corner lighting -->
+  <rect width="1100" height="330" fill="url(#rightGlow)"/>
+  <rect width="1100" height="330" fill="url(#leftGlow)"/>
 
   <!-- Initials badge -->
   <rect x="55" y="40" width="60" height="38" rx="12"
@@ -70,18 +90,22 @@
   <!-- Technology badges -->
   <g font-family="monospace" font-size="14" fill="#C8E8F5">
 
+    <!-- HTML -->
     <rect x="55" y="265" width="105" height="35" rx="8"
           fill="#142C3C" stroke="#28566C"/>
     <text x="107" y="287" text-anchor="middle">HTML</text>
 
+    <!-- CSS -->
     <rect x="170" y="265" width="105" height="35" rx="8"
           fill="#142C3C" stroke="#28566C"/>
     <text x="222" y="287" text-anchor="middle">CSS</text>
 
+    <!-- JavaScript -->
     <rect x="285" y="265" width="120" height="35" rx="8"
           fill="#142C3C" stroke="#28566C"/>
     <text x="345" y="287" text-anchor="middle">JavaScript</text>
 
+    <!-- C -->
     <rect x="415" y="265" width="75" height="35" rx="8"
           fill="#142C3C" stroke="#28566C"/>
     <text x="452" y="287" text-anchor="middle">C</text>
