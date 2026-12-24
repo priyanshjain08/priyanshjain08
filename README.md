@@ -257,11 +257,11 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshjain08&theme=tokyo-night&hide_border=true&area=true" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=priyanshjain08&label=PROFILE+VIEWS&color=blue&style=for-the-badge" />
+   <a href="https://priyanshjain08.github.io/priyanshjain08/">
+    <img src="https://img.shields.io/badge/MY%20CONTRIBUTIONS-LIVE-238636?style=for-the-badge&logo=github&logoColor=white"
+         alt="MY CONTRIBUTIONS LIVE">
+  </a>
+ 
 </p>
 
 <!--<p align="left">
