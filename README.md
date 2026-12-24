@@ -228,40 +228,43 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 <br>
 
 
-## 📈 GitHub Activity
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=priyanshjain08&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="65%" />
-</p>
-
-## 💻 Most Used Languages
+## 📊 GitHub Dashboard
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshjain08&layout=compact&theme=tokyonight&hide_border=true" width="65%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshjain08&theme=tokyonight" width="100%" />
 </p>
 
-## 🔥 Contribution Streak
+<table align="center">
+<tr>
+<td width="50%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=priyanshjain08&theme=tokyonight" width="100%" />
+</td>
+<td width="50%">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=priyanshjain08&theme=tokyonight" width="100%" />
+</td>
+</tr>
+<tr>
+<td width="50%">
+  <img src="https://github-readme-stats.vercel.app/api?username=priyanshjain08&show_icons=true&theme=tokyonight&hide_border=true" width="100%" />
+</td>
+<td width="50%">
+  <img src="https://streak-stats.demolab.com?user=priyanshjain08&theme=tokyonight&hide_border=true" width="100%" />
+</td>
+</tr>
+</table>
+
+## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=priyanshjain08&theme=tokyonight&hide_border=true" width="65%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=priyanshjain08&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </p>
-
-## 📅 Contribution Overview
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshjain08&theme=tokyonight" width="95%" />
-</p>
-
-## 👀 Profile Views
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=priyanshjain08&label=PROFILE+VIEWS&color=blue&style=for-the-badge" />
 </p>
 
-
-<p align="left">
+<!--<p align="left">
   <a href="https://priyanshjain08.github.io/priyanshjain08/">
     <img src="https://img.shields.io/badge/MY%20CONTRIBUTIONS-LIVE-238636?style=for-the-badge&logo=github&logoColor=white"
          alt="MY CONTRIBUTIONS LIVE">
@@ -272,7 +275,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 ![Profile Views](https://komarev.com/ghpvc/?username=priyanshjain080&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
 
-</div>
+</div>-->
 
 
 
