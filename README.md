@@ -230,7 +230,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 ## 📈 Github Activity
 
 
-<p align="center">
+<p align="left">
   <a href="https://priyanshjain08.github.io/priyanshjain08/">
     <img src="https://img.shields.io/badge/MY%20CONTRIBUTIONS-LIVE-238636?style=for-the-badge&logo=github&logoColor=white"
          alt="MY CONTRIBUTIONS LIVE">
