@@ -295,9 +295,14 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 ---
 
-<p align="center">
-  <b>✨ "Code is my language. Creativity is my framework."</b>
-</p>
+
+<hr>
+
+<h2 align="center">
+  ✨ "Code is my language. Creativity is my framework."
+</h2>
+
+<hr>
 
 
 
