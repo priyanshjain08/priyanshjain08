@@ -234,6 +234,12 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
   <img src="https://github-readme-stats.vercel.app/api?username=priyanshjain08&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
 </p>
 
+## 💻 Most Used Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" width="50%" />
+</p>
+
 
 <p align="left">
   <a href="https://priyanshjain08.github.io/priyanshjain08/">
