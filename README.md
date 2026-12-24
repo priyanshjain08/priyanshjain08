@@ -237,6 +237,14 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
   </a>
 </p>
 
+<div align="">
+
+![Profile Views](https://komarev.com/ghpvc/?username=priyanshjain080&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
+
+</div>
+
+
+
 <br>
 
 <!-- <p align="center">
@@ -247,12 +255,6 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 </p>
 
 <br> -->
-
-<div align="">
-
-![Profile Views](https://komarev.com/ghpvc/?username=priyanshjain080&label=PROFILE%20VIEWS&color=0e75b6&style=for-the-badge)
-
-</div>
 
 
 <br>
