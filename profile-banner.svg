@@ -1,0 +1,63 @@
+
+<svg width="1100" height="330" viewBox="0 0 1100 330" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1100" y2="330">
+    <stop stop-color="#101923"/>
+    <stop offset="1" stop-color="#07111D"/>
+  </linearGradient>
+
+  <radialGradient id="glow">
+    <stop stop-color="#087FA5" stop-opacity=".45"/>
+    <stop offset="1" stop-color="#087FA5" stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#42D9FF"/>
+    <stop offset="1" stop-color="#3984FF"/>
+  </linearGradient>
+</defs>
+
+<rect width="1100" height="330" rx="8" fill="url(#bg)"/>
+<circle cx="970" cy="80" r="270" fill="url(#glow)"/>
+
+<rect x="55" y="40" width="60" height="38" rx="12"
+      fill="#102B3C" stroke="#168CB5"/>
+
+<text x="85" y="66" text-anchor="middle"
+      font-family="monospace" font-size="20"
+      font-weight="bold" fill="#42D9FF">PJ</text>
+
+<text x="55" y="119" fill="#42C9F5"
+      font-family="monospace" font-size="15"
+      letter-spacing="3">✦ DEVELOPER | CREATIVE THINKER</text>
+
+<text x="55" y="190" fill="#F1F5F9"
+      font-family="Arial, sans-serif"
+      font-size="57" font-weight="bold">Priyansh Jain</text>
+
+<text x="55" y="230" fill="#A6B4C4"
+      font-family="Arial, sans-serif"
+      font-size="21">Building digital experiences with creativity and code.</text>
+
+<g font-family="monospace" font-size="14" fill="#C8E8F5">
+  <rect x="55" y="265" width="105" height="35" rx="8" fill="#142C3C" stroke="#28566C"/>
+  <text x="107" y="287" text-anchor="middle">HTML</text>
+
+  <rect x="170" y="265" width="105" height="35" rx="8" fill="#142C3C" stroke="#28566C"/>
+  <text x="222" y="287" text-anchor="middle">CSS</text>
+
+  <rect x="285" y="265" width="120" height="35" rx="8" fill="#142C3C" stroke="#28566C"/>
+  <text x="345" y="287" text-anchor="middle">JavaScript</text>
+
+  <rect x="415" y="265" width="75" height="35" rx="8" fill="#142C3C" stroke="#28566C"/>
+  <text x="452" y="287" text-anchor="middle">C</text>
+</g>
+
+<text x="1040" y="48" text-anchor="end"
+      fill="#7894A8" font-family="monospace"
+      font-size="13">github.com/priyanshjain08</text>
+
+<path d="M55 315 H1045" stroke="#234052" stroke-opacity=".6"/>
+
+</svg>
