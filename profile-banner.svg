@@ -6,59 +6,116 @@
 
   <defs>
 
-    <!-- Deep blackish-blue background -->
+    <!-- Deep blackish navy background -->
     <linearGradient id="bg"
       x1="0" y1="0" x2="1100" y2="330"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#090E15"/>
-      <stop offset="50%" stop-color="#080D13"/>
-      <stop offset="100%" stop-color="#090E15"/>
+      <stop offset="0%" stop-color="#0A1018"/>
+      <stop offset="50%" stop-color="#080D14"/>
+      <stop offset="100%" stop-color="#090F17"/>
 
     </linearGradient>
 
-    <!-- Top-right blue glow -->
+    <!-- Brighter top-right blue glow -->
     <radialGradient id="rightGlow"
-      cx="950" cy="65" r="430"
+      cx="960" cy="65" r="480"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#075477" stop-opacity="0.65"/>
-      <stop offset="35%" stop-color="#073B56" stop-opacity="0.42"/>
-      <stop offset="70%" stop-color="#102A3B" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#0A1119" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#087BA5" stop-opacity="0.72"/>
+      <stop offset="25%" stop-color="#07577D" stop-opacity="0.53"/>
+      <stop offset="55%" stop-color="#103A54" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#102538" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0A1018" stop-opacity="0"/>
 
     </radialGradient>
 
-    <!-- Bottom-left teal glow -->
+    <!-- Brighter bottom-left teal glow -->
     <radialGradient id="leftGlow"
-      cx="70" cy="340" r="350"
+      cx="45" cy="350" r="390"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#123C50" stop-opacity="0.48"/>
-      <stop offset="40%" stop-color="#102C3D" stop-opacity="0.30"/>
-      <stop offset="75%" stop-color="#0D1B29" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#090E15" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#15516B" stop-opacity="0.65"/>
+      <stop offset="30%" stop-color="#103F58" stop-opacity="0.43"/>
+      <stop offset="60%" stop-color="#102C40" stop-opacity="0.22"/>
+      <stop offset="85%" stop-color="#0B1A29" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#090F17" stop-opacity="0"/>
 
     </radialGradient>
+
+    <!-- Grid pattern -->
+    <pattern id="grid"
+      width="36" height="36"
+      patternUnits="userSpaceOnUse">
+
+      <path d="M36 0H0V36"
+        stroke="#47718A"
+        stroke-width="0.7"
+        stroke-opacity="0.35"/>
+
+    </pattern>
+
+    <!-- Grid fades towards the centre -->
+    <linearGradient id="gridFade"
+      x1="0" y1="0" x2="600" y2="0"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="white" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="white" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="black" stop-opacity="0"/>
+
+    </linearGradient>
+
+    <mask id="gridMask">
+      <rect width="600" height="330" fill="url(#gridFade)"/>
+    </mask>
 
     <!-- Cyan accent -->
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="accent"
+      x1="0" y1="0" x2="1" y2="1">
+
       <stop stop-color="#42D9FF"/>
       <stop offset="1" stop-color="#3984FF"/>
+
     </linearGradient>
 
   </defs>
 
-  <!-- Background -->
-  <rect width="1100" height="330" rx="8" fill="url(#bg)"/>
+
+  <!-- ================================= -->
+  <!-- BACKGROUND                        -->
+  <!-- ================================= -->
+
+  <rect width="1100" height="330"
+        rx="8" fill="url(#bg)"/>
 
   <!-- Corner lighting -->
-  <rect width="1100" height="330" fill="url(#rightGlow)"/>
-  <rect width="1100" height="330" fill="url(#leftGlow)"/>
+  <rect width="1100" height="330"
+        fill="url(#rightGlow)"/>
 
-  <!-- Initials badge -->
-  <rect x="55" y="40" width="60" height="38" rx="12"
-        fill="#102B3C" stroke="#168CB5"/>
+  <rect width="1100" height="330"
+        fill="url(#leftGlow)"/>
+
+
+  <!-- ================================= -->
+  <!-- SUBTLE LEFT-SIDE GRID             -->
+  <!-- ================================= -->
+
+  <rect x="0" y="0"
+        width="600" height="330"
+        fill="url(#grid)"
+        mask="url(#gridMask)"/>
+
+
+  <!-- ================================= -->
+  <!-- INITIALS BADGE                    -->
+  <!-- ================================= -->
+
+  <rect x="55" y="40"
+        width="60" height="38"
+        rx="12"
+        fill="#102B3C"
+        stroke="#168CB5"/>
 
   <text x="85" y="66"
         text-anchor="middle"
@@ -67,59 +124,108 @@
         font-weight="bold"
         fill="#42D9FF">PJ</text>
 
-  <!-- Developer tagline -->
+
+  <!-- ================================= -->
+  <!-- DEVELOPER TAGLINE                 -->
+  <!-- ================================= -->
+
   <text x="55" y="119"
         fill="#42C9F5"
         font-family="monospace"
         font-size="15"
         letter-spacing="3">✦ DEVELOPER | CREATIVE THINKER</text>
 
-  <!-- Name -->
+
+  <!-- ================================= -->
+  <!-- NAME                              -->
+  <!-- ================================= -->
+
   <text x="55" y="190"
         fill="#F1F5F9"
         font-family="Arial, sans-serif"
         font-size="57"
         font-weight="bold">Priyansh Jain</text>
 
-  <!-- Introduction -->
+
+  <!-- ================================= -->
+  <!-- INTRODUCTION                      -->
+  <!-- ================================= -->
+
   <text x="55" y="230"
         fill="#A6B4C4"
         font-family="Arial, sans-serif"
         font-size="21">Building digital experiences with creativity and code.</text>
 
-  <!-- Technology badges -->
-  <g font-family="monospace" font-size="14" fill="#C8E8F5">
+
+  <!-- ================================= -->
+  <!-- TECHNOLOGY BADGES                 -->
+  <!-- ================================= -->
+
+  <g font-family="monospace"
+     font-size="14"
+     fill="#C8E8F5">
 
     <!-- HTML -->
-    <rect x="55" y="265" width="105" height="35" rx="8"
-          fill="#142C3C" stroke="#28566C"/>
-    <text x="107" y="287" text-anchor="middle">HTML</text>
+    <rect x="55" y="265"
+          width="105" height="35"
+          rx="8"
+          fill="#142C3C"
+          stroke="#28566C"/>
+
+    <text x="107" y="287"
+          text-anchor="middle">HTML</text>
+
 
     <!-- CSS -->
-    <rect x="170" y="265" width="105" height="35" rx="8"
-          fill="#142C3C" stroke="#28566C"/>
-    <text x="222" y="287" text-anchor="middle">CSS</text>
+    <rect x="170" y="265"
+          width="105" height="35"
+          rx="8"
+          fill="#142C3C"
+          stroke="#28566C"/>
+
+    <text x="222" y="287"
+          text-anchor="middle">CSS</text>
+
 
     <!-- JavaScript -->
-    <rect x="285" y="265" width="120" height="35" rx="8"
-          fill="#142C3C" stroke="#28566C"/>
-    <text x="345" y="287" text-anchor="middle">JavaScript</text>
+    <rect x="285" y="265"
+          width="120" height="35"
+          rx="8"
+          fill="#142C3C"
+          stroke="#28566C"/>
+
+    <text x="345" y="287"
+          text-anchor="middle">JavaScript</text>
+
 
     <!-- C -->
-    <rect x="415" y="265" width="75" height="35" rx="8"
-          fill="#142C3C" stroke="#28566C"/>
-    <text x="452" y="287" text-anchor="middle">C</text>
+    <rect x="415" y="265"
+          width="75" height="35"
+          rx="8"
+          fill="#142C3C"
+          stroke="#28566C"/>
+
+    <text x="452" y="287"
+          text-anchor="middle">C</text>
 
   </g>
 
-  <!-- GitHub username -->
+
+  <!-- ================================= -->
+  <!-- GITHUB USERNAME                   -->
+  <!-- ================================= -->
+
   <text x="1040" y="48"
         text-anchor="end"
         fill="#7894A8"
         font-family="monospace"
         font-size="13">github.com/priyanshjain08</text>
 
-  <!-- Bottom separator -->
+
+  <!-- ================================= -->
+  <!-- BOTTOM SEPARATOR                  -->
+  <!-- ================================= -->
+
   <path d="M55 315 H1045"
         stroke="#234052"
         stroke-opacity="0.6"/>
