@@ -311,7 +311,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 <h3 align="center">
   ✨ "Code is my language. Creativity is my framework."
 </h3>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:007BFF,100:0D1117&height=100&section=footer&flip=horizontal" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:007BFF,100:0D1117&height=100&section=footer&reversal=true" alt="Footer" />
 <!--<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:007BFF,100:0D1117&height=100&section=footer" alt="Footer" />-->
 <!--<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="Footer" />-->
 
