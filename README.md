@@ -236,7 +236,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 
 
-## 📊 GitHub Dashboard
+<!--## 📊 GitHub Dashboard
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=priyanshjain08&theme=tokyonight" width="100%" />
@@ -259,7 +259,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
   <img src="https://streak-stats.demolab.com?user=priyanshjain08&theme=tokyonight&hide_border=true" width="100%" />
 </td>
 </tr>
-</table>
+</table>-->
 
 ## 📈 Contribution Activity
 
