@@ -6,76 +6,123 @@
 
   <defs>
 
-    <!-- Deep blackish navy background -->
+    <!-- ================================= -->
+    <!-- BASE BACKGROUND                   -->
+    <!-- ================================= -->
+
     <linearGradient id="bg"
       x1="0" y1="0" x2="1100" y2="330"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#0A1018"/>
-      <stop offset="50%" stop-color="#080D14"/>
-      <stop offset="100%" stop-color="#090F17"/>
+      <stop offset="0%" stop-color="#0A1019"/>
+      <stop offset="50%" stop-color="#070C13"/>
+      <stop offset="100%" stop-color="#090F18"/>
 
     </linearGradient>
 
-    <!-- Brighter top-right blue glow -->
+
+    <!-- ================================= -->
+    <!-- TOP RIGHT: ELECTRIC BLUE GLOW     -->
+    <!-- ================================= -->
+
     <radialGradient id="rightGlow"
-      cx="960" cy="65" r="480"
+      cx="940" cy="55" r="470"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#087BA5" stop-opacity="0.72"/>
-      <stop offset="25%" stop-color="#07577D" stop-opacity="0.53"/>
-      <stop offset="55%" stop-color="#103A54" stop-opacity="0.28"/>
-      <stop offset="80%" stop-color="#102538" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#0A1018" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#00AFFF" stop-opacity="0.48"/>
+      <stop offset="18%" stop-color="#008FD0" stop-opacity="0.42"/>
+      <stop offset="38%" stop-color="#0873A8" stop-opacity="0.32"/>
+      <stop offset="62%" stop-color="#104463" stop-opacity="0.20"/>
+      <stop offset="85%" stop-color="#10263A" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#080D14" stop-opacity="0"/>
 
     </radialGradient>
 
-    <!-- Brighter bottom-left teal glow -->
+
+    <!-- Bright concentrated blue hotspot -->
+    <radialGradient id="rightShine"
+      cx="960" cy="45" r="220"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="#27C9FF" stop-opacity="0.28"/>
+      <stop offset="35%" stop-color="#079BD8" stop-opacity="0.18"/>
+      <stop offset="70%" stop-color="#0873A8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0873A8" stop-opacity="0"/>
+
+    </radialGradient>
+
+
+    <!-- ================================= -->
+    <!-- BOTTOM LEFT: TEAL BLUE GLOW       -->
+    <!-- ================================= -->
+
     <radialGradient id="leftGlow"
-      cx="45" cy="350" r="390"
+      cx="35" cy="350" r="420"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="#15516B" stop-opacity="0.65"/>
-      <stop offset="30%" stop-color="#103F58" stop-opacity="0.43"/>
-      <stop offset="60%" stop-color="#102C40" stop-opacity="0.22"/>
-      <stop offset="85%" stop-color="#0B1A29" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#090F17" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#087FA5" stop-opacity="0.58"/>
+      <stop offset="20%" stop-color="#08678C" stop-opacity="0.46"/>
+      <stop offset="42%" stop-color="#104B68" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#12334A" stop-opacity="0.18"/>
+      <stop offset="85%" stop-color="#0C1D2B" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#080D14" stop-opacity="0"/>
 
     </radialGradient>
 
-    <!-- Grid pattern -->
+
+    <!-- Bright concentrated teal hotspot -->
+    <radialGradient id="leftShine"
+      cx="30" cy="330" r="240"
+      gradientUnits="userSpaceOnUse">
+
+      <stop offset="0%" stop-color="#20C5E8" stop-opacity="0.22"/>
+      <stop offset="35%" stop-color="#0796BC" stop-opacity="0.16"/>
+      <stop offset="75%" stop-color="#087FA5" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#087FA5" stop-opacity="0"/>
+
+    </radialGradient>
+
+
+    <!-- ================================= -->
+    <!-- SUBTLE LEFT-SIDE GRID             -->
+    <!-- ================================= -->
+
     <pattern id="grid"
       width="36" height="36"
       patternUnits="userSpaceOnUse">
 
       <path d="M36 0H0V36"
-        stroke="#47718A"
+        stroke="#65A4C2"
         stroke-width="0.7"
-        stroke-opacity="0.35"/>
+        stroke-opacity="0.27"/>
 
     </pattern>
 
-    <!-- Grid fades towards the centre -->
     <linearGradient id="gridFade"
       x1="0" y1="0" x2="600" y2="0"
       gradientUnits="userSpaceOnUse">
 
-      <stop offset="0%" stop-color="white" stop-opacity="0.85"/>
-      <stop offset="55%" stop-color="white" stop-opacity="0.55"/>
+      <stop offset="0%" stop-color="white" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="white" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="black" stop-opacity="0"/>
 
     </linearGradient>
 
     <mask id="gridMask">
-      <rect width="600" height="330" fill="url(#gridFade)"/>
+      <rect width="600" height="330"
+            fill="url(#gridFade)"/>
     </mask>
 
-    <!-- Cyan accent -->
+
+    <!-- ================================= -->
+    <!-- CYAN ACCENT                       -->
+    <!-- ================================= -->
+
     <linearGradient id="accent"
       x1="0" y1="0" x2="1" y2="1">
 
       <stop stop-color="#42D9FF"/>
-      <stop offset="1" stop-color="#3984FF"/>
+      <stop offset="100%" stop-color="#3984FF"/>
 
     </linearGradient>
 
@@ -89,16 +136,30 @@
   <rect width="1100" height="330"
         rx="8" fill="url(#bg)"/>
 
-  <!-- Corner lighting -->
+
+  <!-- ================================= -->
+  <!-- LAYERED CORNER LIGHTING            -->
+  <!-- ================================= -->
+
+  <!-- Main blue illumination -->
   <rect width="1100" height="330"
         fill="url(#rightGlow)"/>
 
+  <!-- Concentrated blue shine -->
+  <rect width="1100" height="330"
+        fill="url(#rightShine)"/>
+
+  <!-- Main teal illumination -->
   <rect width="1100" height="330"
         fill="url(#leftGlow)"/>
 
+  <!-- Concentrated teal shine -->
+  <rect width="1100" height="330"
+        fill="url(#leftShine)"/>
+
 
   <!-- ================================= -->
-  <!-- SUBTLE LEFT-SIDE GRID             -->
+  <!-- SUBTLE TECH GRID                  -->
   <!-- ================================= -->
 
   <rect x="0" y="0"
@@ -148,7 +209,7 @@
 
 
   <!-- ================================= -->
-  <!-- INTRODUCTION                      -->
+  <!-- INTRODUCTION                     -->
   <!-- ================================= -->
 
   <text x="55" y="230"
@@ -158,7 +219,7 @@
 
 
   <!-- ================================= -->
-  <!-- TECHNOLOGY BADGES                 -->
+  <!-- TECHNOLOGY BADGES                -->
   <!-- ================================= -->
 
   <g font-family="monospace"
@@ -171,7 +232,6 @@
           rx="8"
           fill="#142C3C"
           stroke="#28566C"/>
-
     <text x="107" y="287"
           text-anchor="middle">HTML</text>
 
@@ -182,7 +242,6 @@
           rx="8"
           fill="#142C3C"
           stroke="#28566C"/>
-
     <text x="222" y="287"
           text-anchor="middle">CSS</text>
 
@@ -193,7 +252,6 @@
           rx="8"
           fill="#142C3C"
           stroke="#28566C"/>
-
     <text x="345" y="287"
           text-anchor="middle">JavaScript</text>
 
@@ -204,7 +262,6 @@
           rx="8"
           fill="#142C3C"
           stroke="#28566C"/>
-
     <text x="452" y="287"
           text-anchor="middle">C</text>
 
