@@ -28,13 +28,13 @@
 ## 🪶 About Me
 
 - 💻 Computer Science student building modern, responsive and scalable web applications
-<!--- ⚛️ Experienced with technologies including React, Next.js, Node.js, JavaScript, Supabase and Firebase
-- 🗄️ Working with databases such as PostgreSQL and building complete frontend-to-backend applications-->
 - 🎨 Interested in UI/UX and designing modern interfaces using Figma and Framer
-<!--- 🤖 Exploring automation and workflow development with n8n-->
 - 📊 Skilled in data visualization and productivity tools including Power BI, Excel and PowerPoint
 - 🧠 Continuously learning new technologies and expanding my skills across web development and software development
 - 🚀 Building projects, experimenting with ideas and turning them into functional applications
+<!--- ⚛️ Experienced with technologies including React, Next.js, Node.js, JavaScript, Supabase and Firebase
+- 🗄️ Working with databases such as PostgreSQL and building complete frontend-to-backend applications-->
+<!--- 🤖 Exploring automation and workflow development with n8n-->
 
 <br>
 
