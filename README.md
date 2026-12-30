@@ -2,7 +2,7 @@
 <p align="center">  
   <img src="profile-banner.svg" width="100%" alt="Priyansh Jain - Developer Banner"/> 
 </p>
-
+ 
 
 
 <h1 align = "center">Hi, I'm Priyansh👋🏻</h1><p align="center"> 
