@@ -1,5 +1,5 @@
  
-<p align="center">    
+<p align="center">     
   <img src="profile-banner.svg" width="100%" alt="Priyansh Jain - Developer Banner"/>     
 </p>
  
