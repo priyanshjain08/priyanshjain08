@@ -75,6 +75,7 @@ Here are some ideas to get you started:
 ## 🧠 Coding Profiles:
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/priyanshjain08)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/priyanshjain08)
 
 <br>
 
