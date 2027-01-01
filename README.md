@@ -81,10 +81,20 @@ Here are some ideas to get you started:
 <br>
 
 ## 🛠️ Services
+
+![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-343A40?style=flat)
+![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-343A40?style=flat)
+
+<!--
+![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-2563EB?style=flat)
+![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-E76F51?style=flat)
+-->
+<!-- 
+## 🛠️ Services
 ![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-343A40?style=for-the-badge)
 ![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-343A40?style=for-the-badge)
 <!--![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-2563EB?style=for-the-badge)
-![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-E76F51?style=for-the-badge)-->
+![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-E76F51?style=for-the-badge)--> -->
 
 <br>
 
