@@ -88,7 +88,7 @@ Here are some ideas to get you started:
 <!--
 ![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-2563EB?style=flat)
 ![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-E76F51?style=flat)
--->
+
 <!-- 
 ## 🛠️ Services
 ![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-343A40?style=for-the-badge)
