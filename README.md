@@ -54,8 +54,8 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-
-<div align="center">
+<!-- 
+<div align="center"> -->
 
 ## 🌐 Socials:
 
@@ -165,7 +165,7 @@ Here are some ideas to get you started:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
 
-</div>
+<!-- </div> -->
 
 <!--
 ### ⚡ Automation
