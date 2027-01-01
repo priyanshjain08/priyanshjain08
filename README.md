@@ -66,7 +66,8 @@ Here are some ideas to get you started:
 
 <br>
 
-## 💼 Freelance & Creative Platforms:
+## 💼 Professional & Freelance Platforms:
+
 
 [![Behance](https://img.shields.io/badge/Behance-1769FF?style=flat&logo=behance&logoColor=white)](https://www.behance.net/priyanshjain08)
 [![Fiverr](https://img.shields.io/badge/Fiverr-1DBF73?style=flat&logo=fiverr&logoColor=white)](https://www.fiverr.com/s/2pWp8o4)
