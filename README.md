@@ -33,11 +33,22 @@
 
 <br />
 
+
 <h2 align="center">Selected work.</h2>
 
-<p align="center"><strong>PERSONAL PORTFOLIO</strong><br />A portfolio showcasing my technical skills, projects, and development journey.</p>
-
-<p align="center"><strong>C PROGRAMMING UNIVERSE</strong><br />An interactive, space-themed collection of 20 practical C programs covering arrays, loops, matrices, searching, sorting, number operations, and strings — with an animated solar-system interface and individual code and output viewers.<br /><a href="https://c-programming-projects.web.app/">Explore the project ↗</a></p>
+<table width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <h3>PERSONAL PORTFOLIO</h3>
+      <p>A portfolio showcasing my technical skills, projects, and development journey.</p>
+    </td>
+    <td width="50%" align="center">
+      <h3>C PROGRAMMING UNIVERSE</h3>
+      <p>An interactive, space-themed collection of 20 practical C programs covering arrays, loops, matrices, searching, sorting, number operations, and strings.</p>
+      <a href="https://c-programming-projects.web.app/">Explore the project ↗</a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>MORE PROJECTS IN THE WORKS.</sub></p>
 
