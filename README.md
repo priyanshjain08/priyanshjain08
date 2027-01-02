@@ -69,7 +69,7 @@
 <br />
 
 <p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let's build something together — contact Priyansh" /></a></p>
-<p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><strong>priyanshjain08.official@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://discord.com/users/1569605269661679618">Discord ↗</a></p>
+<p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><strong>priyanshjain08.official@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://wa.me/message/S72OCLI4VFLTG1">Whatsapp ↗</a></p>
 
 <p align="center"><sub>CODE / CREATE / REFINE</sub></p>
 
