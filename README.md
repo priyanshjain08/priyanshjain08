@@ -1,4 +1,50 @@
-    
+<p align="center"><img src="./assets/hero.svg" width="100%" alt="Priyansh Jain — Web Designer and Developer" /></p>
+<p align="center"><strong>🟢 Open to collaborations, freelance projects &amp; creative opportunities</strong></p>
+<p align="center">
+  <a href="mailto:priyanshjain08.official@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-48DFFF?style=for-the-badge&amp;logo=gmail&amp;logoColor=080B17" alt="Email Priyansh" /></a>
+  <a href="https://discord.com/users/1569605269661679618"><img src="https://img.shields.io/badge/DISCORD-242428?style=for-the-badge&amp;logo=discord&amp;logoColor=F4F1E9" alt="Connect on Discord" /></a>
+  <a href="https://github.com/priyanshjain08?tab=repositories"><img src="https://img.shields.io/badge/MY_CODE-242428?style=for-the-badge&amp;logo=github&amp;logoColor=F4F1E9" alt="Explore Priyansh's repositories" /></a>
+</p>
+<p align="center"><a href="https://linkedin.com/in/priyanshjain08">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="https://www.behance.net/priyanshjain08">Behance ↗</a> &nbsp; / &nbsp; <a href="https://www.fiverr.com/priyanshjain_08">Fiverr ↗</a> &nbsp; / &nbsp; <a href="https://www.upwork.com/freelancers/~01f2f278026ae0dda0?mp_source=share">Upwork ↗</a>
+</p>
+<br />
+<p align="center"><img src="./assets/expertise.svg" width="100%" alt="Web experiences, software foundations, and creative design" /></p>
+<br />
+<h2 align="center">The tools behind the work.</h2>
+<p align="center"><sub>FRONTEND &amp; INTERFACES</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark&amp;perline=3" width="210" alt="HTML, CSS, JavaScript" /></p>
+<p align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=mysql,firebase,supabase,docker&amp;theme=dark&amp;perline=4" width="280" alt="MySQL, Firebase, Supabase, Docker" /></p>
+<p align="center"><sub>PROGRAMMING LANGUAGES</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp&amp;theme=dark&amp;perline=2" width="140" alt="C and C++" /></p>
+<p align="center"><sub>DESIGN &amp; WORKFLOW</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=vscode,figma,canva,framer,git,github,gitlab&amp;theme=dark&amp;perline=7" width="490" alt="VS Code, Figma, Canva, Framer, Git, GitHub, GitLab" /></p>
+<p align="center"><sub>HOSTING &amp; OPERATING SYSTEMS</sub></p>
+<p align="center"><img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare,linux,kali&amp;theme=dark&amp;perline=6" width="420" alt="GitHub, Vercel, Netlify, Cloudflare, Linux, Kali Linux" /></p>
+<br />
+<h2 align="center">Selected work.</h2>
+<p align="center"><strong>PERSONAL PORTFOLIO</strong><br />A portfolio showcasing my technical skills, projects, and development journey.</p>
+<p align="center"><strong>C PROGRAMMING UNIVERSE</strong><br />An interactive, space-themed collection of 20 practical C programs covering arrays, loops, matrices, searching, sorting, number operations, and strings — with an animated solar-system interface and individual code and output viewers.<br /><a href="https://c-programming-projects.web.app/">Explore the project ↗</a></p>
+<p align="center"><sub>MORE PROJECTS IN THE WORKS.</sub></p>
+<br />
+<h2 align="center">Find me around the web.</h2>
+<p align="center">
+  <a href="https://bsky.app/profile/priyanshjain08.bsky.social">Bluesky</a> &nbsp; · &nbsp;
+  <a href="https://wa.me/message/S72OCLI4VFLTG1">WhatsApp</a> &nbsp; · &nbsp;
+  <a href="https://leetcode.com/u/priyanshjain08">LeetCode</a> &nbsp; · &nbsp;
+  <a href="https://codeforces.com/profile/priyanshjain08">Codeforces</a> &nbsp; · &nbsp;
+  <a href="https://www.codechef.com/users/priyanshjain08">CodeChef</a>
+</p>
+<p align="center"><a href="https://priyanshjain08.github.io/priyanshjain08/"><img src="https://img.shields.io/badge/VIEW_MY_LIVE_CONTRIBUTIONS-48DFFF?style=for-the-badge&amp;logo=github&amp;logoColor=080B17" alt="View live contribution activity" /></a></p>
+<br />
+<p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><img src="./assets/contact.svg" width="100%" alt="Let's build something together — contact Priyansh" /></a></p>
+<p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><strong>priyanshjain08.official@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://discord.com/users/1569605269661679618">Discord ↗</a></p>
+<p align="center"><sub>CODE / CREATE / REFINE</sub></p>
+
+
+
+
+<!-- 
 <p align="center">      
   <img src="profile-banner.svg" width="100%" alt="Priyansh Jain - Developer Banner"/>     
 </p>
@@ -10,22 +56,22 @@
 <!--<h3 align="center">
   <b>Student • Web Designer • Tech Enthusiast</b>
 </h3>-->
-<p align = "center"> Student • Web Designer • Tech Enthusiast</p> 
+<!-- <p align = "center"> Student • Web Designer • Tech Enthusiast</p>  -->
 <!-- <p align="center">
   <img src="./assets/coffee-code-deploy.gif" width="700">
 </p> -->
 
 
 
-<br>
-
+<!-- <br> -->
+ 
 <!-- <p align="center">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=400&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Building+Modern+Web+Experiences;Turning+Ideas+into+Reality;Crafting+Clean+%26+Responsive+Interfaces;Driven+by+Curiosity%2C+Powered+by+Code;Always+Learning%2C+Always+Building" />
 </p> -->
 
 
 
-## 🪶 About Me
+<!-- ## 🪶 About Me
 
 - 💻 Computer Science student building modern, responsive and scalable web applications
 - 🎨 Interested in UI/UX and designing modern interfaces using Figma and Framer
@@ -36,7 +82,7 @@
 - 🗄️ Working with databases such as PostgreSQL and building complete frontend-to-backend applications-->
 <!--- 🤖 Exploring automation and workflow development with n8n-->
 
-<br>
+<br> -->
 
 
 
@@ -57,7 +103,7 @@ Here are some ideas to get you started:
 <!-- 
 <div align="center"> -->
 
-## 🌐 Socials:
+<!-- ## 🌐 Socials:
 
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:priyanshjain08.official@gmail.com)
 [![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=flat&logo=bluesky&logoColor=white)](https://bsky.app/profile/priyanshjain08.bsky.social)
@@ -86,7 +132,7 @@ Here are some ideas to get you started:
 ## 🛠️ Services
 
 ![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-343A40?style=flat)
-![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-343A40?style=flat)
+![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-343A40?style=flat) -->
 
 <!--
 ![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-2563EB?style=flat)
@@ -99,7 +145,7 @@ Here are some ideas to get you started:
 <!--![Website Development](https://img.shields.io/badge/WEBSITE_DEVELOPMENT-2563EB?style=for-the-badge)
 ![Graphic Design](https://img.shields.io/badge/GRAPHIC_DESIGN-E76F51?style=for-the-badge)--> 
 
-<br>
+<!--<br>
 
 ## 💻 Tech Stack
 
@@ -112,34 +158,34 @@ Here are some ideas to get you started:
 ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)-->
 
-### ⚙️ Backend, Database & Cloud
+<!--### ⚙️ Backend, Database & Cloud
 
 <!--![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)-->
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+<!-- ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) -->
 <!--![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)-->
 
-### 💻 Programming Languages
+<!-- ### 💻 Programming Languages
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white) -->
 <!--![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)-->
 
-### 🛠️ Editor & Design
+<!-- ### 🛠️ Editor & Design
 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat&logo=canva&logoColor=white)
-![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white)
+![Framer](https://img.shields.io/badge/Framer-0055FF?style=flat&logo=framer&logoColor=white) -->
 <!--![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=flat&logo=android-studio&logoColor=white)-->
 
-### 🧰 Tools & Version Control
+<!-- ### 🧰 Tools & Version Control
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -164,7 +210,7 @@ Here are some ideas to get you started:
 ### 🐧 Operating Systems
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white) -->
 
 <!-- </div> -->
 
@@ -325,7 +371,7 @@ Here are some ideas to get you started:
   <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare,wordpress&theme=dark" />
 </p>
 -->
-<br>
+<!-- <br>
 
 ## 📂 Featured Projects
 
@@ -338,7 +384,7 @@ Exploring, building, and learning through code. A portfolio of my technical skil
 
 An interactive, space-themed C Programming collection featuring **20 practical programs** covering arrays, loops, matrices, searching, sorting, number operations, and strings. Explore programs through an animated solar system interface with individual code and output viewers.
 https://c-programming-projects.web.app/
-
+ -->
 
 
 <!--### Personal Portfolio
@@ -354,9 +400,9 @@ Multi-tenant inventory intelligence platform for retail, with demand forecasting
 A self-healing platform that detects service failures, diagnoses the cause, applies approved fixes automatically, and verifies the recovery.
 
 -->
-<b> More projects coming soon... </b>
+<!-- <b> More projects coming soon... </b>
 
-<br>
+<br> -->
 
 
 
@@ -385,7 +431,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 </tr>
 </table>-->
 
-
+<!-- 
 ## 📈 Contribution Activity
 
 <p align="center">
@@ -393,7 +439,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
     <img src="https://img.shields.io/badge/MY%20CONTRIBUTIONS-LIVE-238636?style=flat&logo=github&logoColor=white"
          alt="MY CONTRIBUTIONS LIVE">
   </a>
-</p>
+</p> -->
 
 <!-- ## 📈 Contribution Activity
 
@@ -431,7 +477,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 
 <br> -->
 
-
+<!-- 
 <br>
 
 ---
@@ -440,7 +486,7 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
   ✨ "Code is my language. Creativity is my framework."
 </h3>
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007BFF,100:00F5FF&height=100&section=footer&reversal=true" alt="Footer" />
-
+ -->
 
 <!--<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=100&section=footer" alt="Footer" />-->
 
@@ -477,4 +523,4 @@ A self-healing platform that detects service failures, diagnoses the cause, appl
 ---
 [![](https://komarev.com/ghpvc/?username=priyanshjain08&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) --> 
