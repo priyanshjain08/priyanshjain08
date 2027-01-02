@@ -89,4 +89,4 @@
 
 <p align="center"><sub>CODE / CREATE / REFINE</sub></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007BFF,100:00F5FF&height=150&section=footer&reversal=true" alt="Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007BFF,100:00F5FF&height=110&section=footer&reversal=true" alt="Footer" />
