@@ -40,9 +40,9 @@
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/koyeb/121212;theme=dark&amp;" height="48" alt="Koyeb" />
+  <img src="https://cdn.simpleicons.org/koyeb/121212" height="48" alt="Koyeb" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/infinityfree/7738C8" height="48" alt="InfinityFree" />
+  <img src="https://cdn.simpleicons.org/infinityfree/7738C8;theme=dark&amp;" height="48" alt="InfinityFree" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/hostinger/673DE6" height="48" alt="Hostinger" />
   &nbsp;
