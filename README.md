@@ -33,24 +33,25 @@
 </p>
 <p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
 
+<p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare,render,wordpress&amp;theme=dark&amp;perline=6" width="420" alt="GitHub, Vercel, Netlify, Cloudflare, Render, WordPress" />
 </p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/koyeb/FFFFFF" height="48" alt="Koyeb" />
+  <img src="https://cdn.simpleicons.org/koyeb/121212" height="48" alt="Koyeb" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/infinityfree/FFFFFF" height="48" alt="InfinityFree" />
+  <img src="https://cdn.simpleicons.org/infinityfree/7738C8" height="48" alt="InfinityFree" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/hostinger/FFFFFF" height="48" alt="Hostinger" />
+  <img src="https://cdn.simpleicons.org/hostinger/673DE6" height="48" alt="Hostinger" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/godaddy/FFFFFF" height="48" alt="GoDaddy" />
   &nbsp;
-  <img src="https://cdn.simpleicons.org/wix/FFFFFF" height="48" alt="Wix" />
+  <img src="https://cdn.simpleicons.org/wix/0C6EFC" height="48" alt="Wix" />
   &nbsp;
   <img src="https://cdn.simpleicons.org/squarespace/FFFFFF" height="48" alt="Squarespace" />
-</p>
-<p align="center"><sub>OPERATING SYSTEMS</sub></p>
+</p><p align="center"><sub>OPERATING SYSTEMS</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,kali,ubuntu&amp;theme=dark&amp;perline=4" width="280" alt="Windows, Linux, Kali Linux and Ubuntu" />
 </p>
