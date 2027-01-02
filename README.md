@@ -19,8 +19,9 @@
 
 <h2 align="center">The tools behind the work.</h2>
 <p align="center"><sub>FRONTEND &amp; INTERFACES</sub></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark&amp;perline=3" width="210" alt="HTML, CSS, JavaScript" /></p>
-<p align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react&amp;theme=dark&amp;perline=5" width="350" alt="HTML, CSS, JavaScript, TypeScript and React" />
+</p> <p> align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgresql,firebase,supabase,docker&amp;theme=dark&amp;perline=6" width="420" alt="MySQL, Firebase, Supabase, Docker, Node.js, PostgreSQL" />
 </p>
