@@ -53,7 +53,7 @@
     <td width="50%" align="center">
       <h3>PERSONAL PORTFOLIO</h3>
       <p>Exploring, building, and learning through code. A portfolio of my technical skills, projects, and development journey.</p>
-       <a href="https://pj-portfolio-08.web.app/">Explore the project ↗</a>
+       <a href="">Explore the project ↗</a>
     </td>
     <td width="50%" align="center">
       <h3>C PROGRAMMING UNIVERSE</h3>
