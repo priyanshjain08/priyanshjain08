@@ -58,7 +58,7 @@
     <td width="50%" align="center">
       <h3>C PROGRAMMING UNIVERSE</h3>
       <p>An interactive, space-themed collection of 20 practical C programs covering arrays, loops, matrices, searching, sorting, number operations, and strings.</p>
-      <a href="https://c-programming-projects.web.app/">Explore the project ↗</a>
+      <a href="">Explore the project ↗</a>
     </td>
   </tr>
 </table>
