@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/hero.svg" width="100%" alt="Priyansh Jain — Web Designer and Developer" /></p>
+  <p align="center"><img src="./assets/hero.svg" width="100%" alt="Priyansh Jain — Web Designer and Developer" /></p>
 
 <p align="center"><strong>🟢 Open to collaborations, freelance projects &amp; creative opportunities</strong></p>
 
@@ -17,7 +17,7 @@
 
 <br />
 
-<h2 align="center">The tools behind the work.</h2>
+<h1 align="center">The tools behind the work.</h1>
 <p align="center"><sub>FRONTEND &amp; INTERFACES</sub></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark&amp;perline=3" width="210" alt="HTML, CSS, JavaScript" /></p>
 <p align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
