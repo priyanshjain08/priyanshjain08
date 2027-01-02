@@ -37,7 +37,7 @@
 </p>
 <p align="center"><sub>OPERATING SYSTEMS</sub></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,kali,ubuntu&amp;theme=dark&amp;perline=3" width="210" alt="Linux, Kali Linux and Ubuntu" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,kali,ubuntu&amp;theme=dark&amp;perline=4" width="280" alt="Windows, Linux, Kali Linux and Ubuntu" />
 </p>
 <br />
 
