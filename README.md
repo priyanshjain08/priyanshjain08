@@ -8,8 +8,8 @@
   <a href="https://github.com/priyanshjain08?tab=repositories"><img src="https://img.shields.io/badge/MY_CODE-242428?style=for-the-badge&amp;logo=github&amp;logoColor=F4F1E9" alt="Explore Priyansh's repositories" /></a>
 </p>
 
-<p align="center"><a href="https://linkedin.com/in/priyanshjain08">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="https://www.behance.net/priyanshjain08">Behance ↗</a> &nbsp; / &nbsp; <a href="https://www.fiverr.com/priyanshjain_08">Fiverr ↗</a> &nbsp; / &nbsp; <a href="https://www.upwork.com/freelancers/~01f2f278026ae0dda0?mp_source=share">Upwork ↗</a>
-</p>
+<!-- <p align="center"><a href="https://linkedin.com/in/priyanshjain08">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="https://www.behance.net/priyanshjain08">Behance ↗</a> &nbsp; / &nbsp; <a href="https://www.fiverr.com/priyanshjain_08">Fiverr ↗</a> &nbsp; / &nbsp; <a href="https://www.upwork.com/freelancers/~01f2f278026ae0dda0?mp_source=share">Upwork ↗</a>
+</p> -->
 
 <br />
 
