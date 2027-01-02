@@ -32,10 +32,11 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,kotlin&amp;theme=dark&amp;perline=5" width="350" alt="C, C++, Python, Java and Kotlin" />
 </p><p align="center"><sub>DESIGN &amp; WORKFLOW</sub></p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio&amp;theme=dark&amp;perline=3" width="210" alt="VS Code, Figma and Android Studio" />
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab&amp;theme=dark&amp;perline=3" width="210" alt="Git, GitHub and GitLab" />
-</p><p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
+  <img src="https://skillicons.dev/icons?i=vscode,figma,androidstudio,git,github,gitlab&amp;theme=dark&amp;perline=6" width="420" alt="VS Code, Figma, Android Studio, Git, GitHub and GitLab" />
+</p>
+<p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare&amp;theme=dark&amp;perline=4" width="280" alt="GitHub, Vercel, Netlify and Cloudflare" />
 </p>
