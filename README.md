@@ -32,13 +32,9 @@
   <img src="https://skillicons.dev/icons?i=vscode,figma&amp;theme=dark&amp;perline=2" width="140" alt="VS Code and Figma" /><img src="https://skillicons.dev/icons?i=git,github,gitlab&amp;theme=dark&amp;perline=3" width="210" alt="Git, GitHub and GitLab" />
 </p>
 <p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
-
-<p align="center"><sub>HOSTING &amp; DEPLOYMENT</sub></p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare&amp;theme=dark&amp;perline=6" width="420" alt="GitHub, Vercel, Netlify, Cloudflare, Render, WordPress" />
+  <img src="https://skillicons.dev/icons?i=github,vercel,netlify,cloudflare&amp;theme=dark&amp;perline=4" width="280" alt="GitHub, Vercel, Netlify and Cloudflare" />
 </p>
-
 </p><p align="center"><sub>OPERATING SYSTEMS</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,kali,ubuntu&amp;theme=dark&amp;perline=4" width="280" alt="Windows, Linux, Kali Linux and Ubuntu" />
