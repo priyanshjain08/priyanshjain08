@@ -68,14 +68,18 @@
 <br />
 
 <h2 align="center">Find me around the web.</h2>
+
 <p align="center">
+  <a href="https://linkedin.com/in/priyanshjain08">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="https://www.behance.net/priyanshjain08">Behance</a> &nbsp; · &nbsp;
+  <a href="https://www.fiverr.com/priyanshjain_08">Fiverr</a> &nbsp; · &nbsp;
+  <a href="https://www.upwork.com/freelancers/~01f2f278026ae0dda0?mp_source=share">Upwork</a> &nbsp; · &nbsp;
   <a href="https://bsky.app/profile/priyanshjain08.bsky.social">Bluesky</a> &nbsp; · &nbsp;
   <a href="https://wa.me/message/S72OCLI4VFLTG1">WhatsApp</a> &nbsp; · &nbsp;
   <a href="https://leetcode.com/u/priyanshjain08">LeetCode</a> &nbsp; · &nbsp;
   <a href="https://codeforces.com/profile/priyanshjain08">Codeforces</a> &nbsp; · &nbsp;
   <a href="https://www.codechef.com/users/priyanshjain08">CodeChef</a>
 </p>
-
 <p align="center"><a href="https://priyanshjain08.github.io/priyanshjain08/"><img src="https://img.shields.io/badge/VIEW_MY_LIVE_CONTRIBUTIONS-48DFFF?style=for-the-badge&amp;logo=github&amp;logoColor=080B17" alt="View live contribution activity" /></a></p>
 
 <br />
