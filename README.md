@@ -71,3 +71,5 @@
 <p align="center"><a href="mailto:priyanshjain08.official@gmail.com"><strong>priyanshjain08.official@gmail.com</strong></a> &nbsp; · &nbsp; <a href="https://discord.com/users/1569605269661679618">Discord ↗</a></p>
 
 <p align="center"><sub>CODE / CREATE / REFINE</sub></p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007BFF,100:00F5FF&height=100&section=footer&reversal=true" alt="Footer" />
