@@ -21,11 +21,12 @@
 <p align="center"><sub>FRONTEND &amp; INTERFACES</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react&amp;theme=dark&amp;perline=5" width="350" alt="HTML, CSS, JavaScript, TypeScript and React" />
-</p> <p> align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgresql,firebase,supabase,docker&amp;theme=dark&amp;perline=6" width="420" alt="MySQL, Firebase, Supabase, Docker, Node.js, PostgreSQL" />
 </p>
-<p align="center"><sub>PROGRAMMING LANGUAGES</sub></p>
+
+<p align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,mysql,postgresql,firebase,supabase,docker&amp;theme=dark&amp;perline=6" width="420" alt="Node.js, MySQL, PostgreSQL, Firebase, Supabase and Docker" />
+</p><p align="center"><sub>PROGRAMMING LANGUAGES</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,cpp,python,java,kotlin&amp;theme=dark&amp;perline=5" width="350" alt="C, C++, Python, Java and Kotlin" />
 </p><p align="center"><sub>DESIGN &amp; WORKFLOW</sub></p>
