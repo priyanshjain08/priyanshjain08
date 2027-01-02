@@ -13,7 +13,7 @@
 
 <br />
 
-<p align="center"><img src="./assets/expertise.svg" width="100%" alt="Web experiences, software foundations, and creative design" /></p>
+
 
 <br />
 
