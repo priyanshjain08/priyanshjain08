@@ -23,7 +23,9 @@
 <p align="center"><sub>BACKEND, DATABASE &amp; CLOUD</sub></p>
 <p align="center"><img src="https://skillicons.dev/icons?i=mysql,firebase,supabase,docker&amp;theme=dark&amp;perline=4" width="280" alt="MySQL, Firebase, Supabase, Docker" /></p>
 <p align="center"><sub>PROGRAMMING LANGUAGES</sub></p>
-<p align="center"><img src="https://skillicons.dev/icons?i=c,cpp&amp;theme=dark&amp;perline=2" width="140" alt="C and C++" /></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,java&theme=dark&perline=4" width="280" alt="C, C++, Python and Java" />
+</p>
 <p align="center"><sub>DESIGN &amp; WORKFLOW</sub></p>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=vscode,figma&amp;theme=dark&amp;perline=2" width="140" alt="VS Code and Figma" /><img src="https://skillicons.dev/icons?i=git,github,gitlab&amp;theme=dark&amp;perline=3" width="210" alt="Git, GitHub and GitLab" />
